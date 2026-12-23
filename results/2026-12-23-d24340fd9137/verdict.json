@@ -1,0 +1,495 @@
+{
+ "overall": "warn",
+ "commits": {
+  "baseline": "d24340fd9137728310950c57433b889653c7c0cb",
+  "candidate": "d24340fd9137728310950c57433b889653c7c0cb"
+ },
+ "health": {
+  "iops": 23382,
+  "mib_s": 91.3
+ },
+ "errors": [],
+ "metrics": [
+  {
+   "metric": "load botpike/b1/c1 ops/s",
+   "status": "pass",
+   "baseline": 305.5,
+   "candidate": 336.3,
+   "worse_by": 0.0141,
+   "worse_by_rounds": [
+    0.0141,
+    0.128,
+    -0.2584
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "load botpike/b1/c1 p50 \u00b5s",
+   "status": "pass",
+   "baseline": 1407,
+   "candidate": 1407,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    -0.0435,
+    0.0,
+    0.0
+   ],
+   "threshold": 0.15
+  },
+  {
+   "metric": "load botpike/b1/c1 p99 \u00b5s",
+   "status": "pass",
+   "baseline": 86015,
+   "candidate": 90111,
+   "worse_by": -0.1429,
+   "worse_by_rounds": [
+    -0.1429,
+    1.0,
+    -0.4762
+   ],
+   "threshold": 0.25
+  },
+  {
+   "metric": "load botpike/b1/c12 ops/s",
+   "status": "pass",
+   "baseline": 1527.0,
+   "candidate": 1509.0,
+   "worse_by": 0.0195,
+   "worse_by_rounds": [
+    0.0195,
+    -0.0016,
+    0.0284
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "load botpike/b1/c12 p50 \u00b5s",
+   "status": "pass",
+   "baseline": 4351,
+   "candidate": 4607,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    0.0588,
+    0.0,
+    0.0
+   ],
+   "threshold": 0.15
+  },
+  {
+   "metric": "load botpike/b1/c12 p99 \u00b5s",
+   "status": "warn",
+   "baseline": 53247,
+   "candidate": 98303,
+   "worse_by": 1.4,
+   "worse_by_rounds": [
+    1.4,
+    2.2308,
+    -0.5714
+   ],
+   "threshold": 0.25
+  },
+  {
+   "metric": "load c1/b1 ops/s",
+   "status": "pass",
+   "baseline": 248.3,
+   "candidate": 250.4,
+   "worse_by": -0.0149,
+   "worse_by_rounds": [
+    0.0333,
+    -0.0149,
+    -0.0517
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "load c1/b1 p50 \u00b5s",
+   "status": "pass",
+   "baseline": 31743,
+   "candidate": 30719,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    0.0,
+    0.0,
+    -0.0323
+   ],
+   "threshold": 0.15
+  },
+  {
+   "metric": "load c1/b1 p99 \u00b5s",
+   "status": "pass",
+   "baseline": 61439,
+   "candidate": 69631,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    0.2,
+    0.0,
+    -0.0556
+   ],
+   "threshold": 0.25
+  },
+  {
+   "metric": "load c1/b64 ops/s",
+   "status": "pass",
+   "baseline": 244.6,
+   "candidate": 241.4,
+   "worse_by": 0.0231,
+   "worse_by_rounds": [
+    0.0231,
+    0.0356,
+    -0.0254
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "load c1/b64 p50 \u00b5s",
+   "status": "pass",
+   "baseline": 31743,
+   "candidate": 31743,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "threshold": 0.15
+  },
+  {
+   "metric": "load c1/b64 p99 \u00b5s",
+   "status": "pass",
+   "baseline": 73727,
+   "candidate": 63487,
+   "worse_by": -0.0323,
+   "worse_by_rounds": [
+    -0.0323,
+    0.0,
+    -0.1389
+   ],
+   "threshold": 0.25
+  },
+  {
+   "metric": "load c2/b1 ops/s",
+   "status": "pass",
+   "baseline": 120.0,
+   "candidate": 122.0,
+   "worse_by": 0.0105,
+   "worse_by_rounds": [
+    0.0105,
+    -0.0436,
+    0.0292
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "load c2/b1 p50 \u00b5s",
+   "status": "pass",
+   "baseline": 69631,
+   "candidate": 63487,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    0.0,
+    -0.1389,
+    0.0588
+   ],
+   "threshold": 0.15
+  },
+  {
+   "metric": "load c2/b1 p99 \u00b5s",
+   "status": "pass",
+   "baseline": 118783,
+   "candidate": 122879,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    0.0,
+    -0.0345,
+    0.1724
+   ],
+   "threshold": 0.25
+  },
+  {
+   "metric": "load c3/b1 ops/s",
+   "status": "pass",
+   "baseline": 53.3,
+   "candidate": 55.0,
+   "worse_by": -0.0238,
+   "worse_by_rounds": [
+    -0.0238,
+    -0.0188,
+    -0.0597
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "load c3/b1 p50 \u00b5s",
+   "status": "pass",
+   "baseline": 81919,
+   "candidate": 81919,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    0.1,
+    0.0,
+    -0.1304
+   ],
+   "threshold": 0.15
+  },
+  {
+   "metric": "load c3/b1 p99 \u00b5s",
+   "status": "pass",
+   "baseline": 1048575,
+   "candidate": 983039,
+   "worse_by": -0.1,
+   "worse_by_rounds": [
+    -0.1,
+    -0.1176,
+    0.0625
+   ],
+   "threshold": 0.25
+  },
+  {
+   "metric": "load c3_adds/b1 ops/s",
+   "status": "pass",
+   "baseline": 247.7,
+   "candidate": 246.5,
+   "worse_by": -0.0094,
+   "worse_by_rounds": [
+    -0.0258,
+    -0.0094,
+    0.0319
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "load c3_adds/b1 p50 \u00b5s",
+   "status": "pass",
+   "baseline": 30719,
+   "candidate": 30719,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    0.0,
+    -0.0323,
+    0.0333
+   ],
+   "threshold": 0.15
+  },
+  {
+   "metric": "load c3_adds/b1 p99 \u00b5s",
+   "status": "pass",
+   "baseline": 61439,
+   "candidate": 69631,
+   "worse_by": 0.1333,
+   "worse_by_rounds": [
+    0.1333,
+    -0.1176,
+    0.2
+   ],
+   "threshold": 0.25
+  },
+  {
+   "metric": "load c4/b1 ops/s",
+   "status": "pass",
+   "baseline": 251.7,
+   "candidate": 243.7,
+   "worse_by": 0.0338,
+   "worse_by_rounds": [
+    0.048,
+    -0.0146,
+    0.0338
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "load c4/b1 p50 \u00b5s",
+   "status": "pass",
+   "baseline": 30719,
+   "candidate": 30719,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    0.0333,
+    0.0,
+    0.0
+   ],
+   "threshold": 0.15
+  },
+  {
+   "metric": "load c4/b1 p99 \u00b5s",
+   "status": "pass",
+   "baseline": 61439,
+   "candidate": 61439,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    0.0,
+    -0.1667,
+    0.2
+   ],
+   "threshold": 0.25
+  },
+  {
+   "metric": "load c4/b64 ops/s",
+   "status": "pass",
+   "baseline": 251.9,
+   "candidate": 249.0,
+   "worse_by": 0.0174,
+   "worse_by_rounds": [
+    -0.0301,
+    0.0445,
+    0.0174
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "load c4/b64 p50 \u00b5s",
+   "status": "pass",
+   "baseline": 30719,
+   "candidate": 30719,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    -0.0323,
+    0.0333,
+    0.0
+   ],
+   "threshold": 0.15
+  },
+  {
+   "metric": "load c4/b64 p99 \u00b5s",
+   "status": "pass",
+   "baseline": 69631,
+   "candidate": 61439,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    -0.1176,
+    0.0,
+    0.0
+   ],
+   "threshold": 0.25
+  },
+  {
+   "metric": "load c5/b1024 ops/s",
+   "status": "pass",
+   "baseline": 247.9,
+   "candidate": 238.6,
+   "worse_by": 0.0371,
+   "worse_by_rounds": [
+    0.0449,
+    0.0226,
+    0.0371
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "load c5/b1024 p50 \u00b5s",
+   "status": "pass",
+   "baseline": 31743,
+   "candidate": 31743,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    0.0,
+    0.0,
+    0.0333
+   ],
+   "threshold": 0.15
+  },
+  {
+   "metric": "load c5/b1024 p99 \u00b5s",
+   "status": "pass",
+   "baseline": 61439,
+   "candidate": 73727,
+   "worse_by": 0.2,
+   "worse_by_rounds": [
+    0.3333,
+    0.1613,
+    0.2
+   ],
+   "threshold": 0.25
+  },
+  {
+   "metric": "load c7/b1 ops/s",
+   "status": "pass",
+   "baseline": 210.7,
+   "candidate": 206.3,
+   "worse_by": 0.019,
+   "worse_by_rounds": [
+    0.0273,
+    0.019,
+    0.0115
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "load c7/b1 p50 \u00b5s",
+   "status": "pass",
+   "baseline": 36863,
+   "candidate": 40959,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    -0.1111,
+    0.2903,
+    0.0
+   ],
+   "threshold": 0.15
+  },
+  {
+   "metric": "load c7/b1 p99 \u00b5s",
+   "status": "pass",
+   "baseline": 102399,
+   "candidate": 102399,
+   "worse_by": 0.0,
+   "worse_by_rounds": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "threshold": 0.25
+  },
+  {
+   "metric": "micro declared_views.as_of_middle_ns",
+   "status": "pass",
+   "baseline": 250341879,
+   "candidate": 254311691,
+   "worse_by": -0.0407,
+   "worse_by_rounds": [
+    -0.0509,
+    -0.0407,
+    0.0159
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "micro declared_views.latest_ns",
+   "status": "pass",
+   "baseline": 103800719,
+   "candidate": 107262591,
+   "worse_by": 0.0037,
+   "worse_by_rounds": [
+    0.0037,
+    -0.0653,
+    0.0334
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "micro documents.decode_ns_per_document",
+   "status": "pass",
+   "baseline": 10244,
+   "candidate": 9990,
+   "worse_by": -0.009,
+   "worse_by_rounds": [
+    -0.0271,
+    -0.009,
+    0.0426
+   ],
+   "threshold": 0.1
+  },
+  {
+   "metric": "micro documents.encode_ns_per_document",
+   "status": "pass",
+   "baseline": 271425,
+   "candidate": 262747,
+   "worse_by": -0.0286,
+   "worse_by_rounds": [
+    -0.0725,
+    0.01,
+    -0.0286
+   ],
+   "threshold": 0.1
+  }
+ ]
+}
