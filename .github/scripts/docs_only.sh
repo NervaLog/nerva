@@ -6,7 +6,7 @@
 # These Markdown files are read by a build step or a test, so they count as code:
 #   docs/ERRORS.md  (unit tests: diagnostic, wire_code, http_connection)
 #   UPSTREAM.md     (.github/scripts/sbom.py and test_sbom.py)
-# Re-check with: grep -rn '\.md"' build.zig src .github/scripts perf ops
+# Re-check with: grep -rn '\.md"' build.zig src scripts .github/scripts perf ops
 set -eu
 
 reads_md='^(docs/ERRORS\.md|UPSTREAM\.md)$'
